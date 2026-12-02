@@ -1,4 +1,4 @@
-# 3-Pin Fan
+# 4-Pin Fan // CONTENT PENDING
 
 ## HARDWARE
 
