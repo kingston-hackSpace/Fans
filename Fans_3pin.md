@@ -1,1 +1,1 @@
-# 3-Pin Fans
+# 3-Pin Fan
