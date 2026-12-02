@@ -20,7 +20,7 @@ Download and explore the following Arduino Codes
 
 [Turning the fan ON/OFF](https://github.com/kingston-hackSpace/Fans/blob/main/fan_basic.ino)
 
-[Programming slow/fast speeds]
+[Programming slow/fast speeds](https://github.com/kingston-hackSpace/Fans/blob/main/Fan_speeds.ino)
 
 ---
 ### STEP 3: TRIGGER A FAN WITH A SENSOR
