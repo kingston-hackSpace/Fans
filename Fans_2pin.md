@@ -16,9 +16,11 @@ Make sure:
 ---
 ### STEP 2: BASIC PROGRAMMING
 
-Download and upload [this code to your Arduino board](https://github.com/kingston-hackSpace/Fans/blob/main/fan_basic.ino)
+Download and explore the following Arduino Codes
 
-This example uses PWM to control the fan speed.
+[Turning the fan ON/OFF](https://github.com/kingston-hackSpace/Fans/blob/main/fan_basic.ino)
+
+[Programming slow/fast speeds]
 
 ---
 ### STEP 3: TRIGGER A FAN WITH A SENSOR
