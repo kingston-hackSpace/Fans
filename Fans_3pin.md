@@ -1,1 +1,7 @@
 # 3-Pin Fan
+
+## HARDWARE
+
+## WIRING
+
+## CODE and INSTRUCTIONS
